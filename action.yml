@@ -1,0 +1,7 @@
+name: tidy
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env: { GH_TOKEN: "${{ github.token }}" }
+      run: bash "$GITHUB_ACTION_PATH/run.sh"
